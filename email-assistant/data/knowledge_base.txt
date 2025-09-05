@@ -1,0 +1,7 @@
+Sample Knowledge Base
+---------------------
+1) Password reset:
+ - If user cannot login, ask them to reset password via /reset link. Allow 24h for propagation.
+
+2) Billing:
+ - For invoice queries, include order id and transaction id. Refunds processed within 5-7 business days.
